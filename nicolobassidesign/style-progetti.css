@@ -1,0 +1,133 @@
+:root {
+  --bg-color: #000000;       /* Nero */
+  --accent-color: #c8a2c8;   /* Lilla tenue */
+  --text-color: #f5f5f5;     /* Testo chiaro */
+  --muted-color: #bbbbbb;    /* Testo secondario */
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+header h1 {
+  font-size: 3rem;
+  color: var(--accent-color);
+  margin-bottom: 0.5rem;
+}
+
+header p {
+  color: var(--muted-color);
+  font-size: 1.2rem;
+}
+
+/* Navbar */
+nav {
+  margin-bottom: 2rem;
+}
+
+nav a {
+  color: var(--text-color);
+  text-decoration: none;
+  margin: 0 1rem;
+  font-weight: 500;
+  display: inline-block;
+  position: relative;
+  transition: color 0.3s ease, transform 0.3s ease;
+  /* rimossa la linea verticale */
+  padding-right: 0; 
+  border-right: none;
+}
+
+nav a:hover {
+  color: var(--accent-color);
+  transform: scale(1.15);
+}
+
+/* Linea animata sotto il link */
+nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 2px;
+  background: var(--accent-color);
+  transition: width 0.3s ease;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+
+/* Container progetti */
+.progetti-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2.5rem;
+  max-width: 1200px;
+  margin: 4rem auto;
+  padding: 0 2rem;
+}
+
+/* Box progetto */
+.progetto-box {
+  background: #111;
+  border-radius: 16px;
+  padding: 2rem;
+  text-align: center;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.5);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.progetto-box:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 25px rgba(200, 162, 200, 0.35);
+}
+
+/* Immagine progetto */
+.progetto-box img {
+  max-width: 100px;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+}
+
+/* Titolo progetto */
+.progetto-box h3 {
+  color: var(--accent-color);
+  font-size: 1.4rem;
+  margin: 0.5rem 0;
+}
+
+/* Descrizione progetto */
+.progetto-box p {
+  color: #ddd;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 2rem 1rem;
+  font-size: 0.9rem;
+  color: var(--muted-color);
+  border-top: 1px solid #222;
+}

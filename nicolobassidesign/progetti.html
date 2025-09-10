@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Progetti — Nome Cognome</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style-progetti.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="index.html">Home</a> | 
+    <a href="progetti.html">Progetti</a> |
+    <a href="contatti.html">Contatti</a>
+  </nav>
+
+  <h1>Progetti</h1>
+  <p>Selezione dei progetti realizzati, ciascuno in un box dedicato.</p>
+</header>
+
+<main>
+  <section class="progetti-container">
+
+    <div class="progetto-box">
+      <img src="logos/progetto1.png" alt="Logo Progetto 1">
+      <h3>Progetto 1</h3>
+      <p>Descrizione breve del progetto 1, tecnologie usate e risultati ottenuti.</p>
+    </div>
+
+    <div class="progetto-box">
+      <img src="logos/progetto2.png" alt="Logo Progetto 2">
+      <h3>Progetto 2</h3>
+      <p>Descrizione breve del progetto 2, tecnologie usate e risultati ottenuti.</p>
+    </div>
+
+    <div class="progetto-box">
+      <img src="logos/progetto3.png" alt="Logo Progetto 3">
+      <h3>Progetto 3</h3>
+      <p>Descrizione breve del progetto 3, tecnologie usate e risultati ottenuti.</p>
+    </div>
+
+    <div class="progetto-box">
+      <img src="logos/progetto4.png" alt="Logo Progetto 4">
+      <h3>Progetto 4</h3>
+      <p>Descrizione breve del progetto 4, tecnologie usate e risultati ottenuti.</p>
+    </div>
+
+  </section>
+</main>
+
+<footer>
+  <p>© <span id="anno"></span> Nome Cognome</p>
+  <script>
+    document.getElementById('anno').textContent = new Date().getFullYear();
+  </script>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contatti — Nome Cognome</title>
+  <meta name="description" content="Pagina contatti del portfolio di Nome Cognome. Scrivimi per collaborazioni, progetti o consulenze.">
+  
+  <!-- Link al CSS principale -->
+  <link rel="stylesheet" href="style-index.css">
+</head>
+<body>
+  <!-- Header con navigazione -->
+  <header>
+    <nav aria-label="Navigazione principale">
+      <a href="index.html">Home</a> |
+      <a href="progetti.html">Progetti</a> |
+      <a href="contatti.html">Contatti</a>
+    </nav>
+
+    <h1>Contatti</h1>
+    <p>Scrivimi per progetti, collaborazioni o consulenze.</p>
+  </header>
+
+  <!-- Sezione contatti -->
+  <main>
+    <section id="contatti">
+      <div class="contact-box">
+        <h2>Scrivimi</h2>
+        <p>Compila il form qui sotto e ti risponderò al più presto.</p>
+
+        <form method="post" action="#">
+          <label for="nome">Nome</label>
+          <input id="nome" name="nome" type="text" placeholder="Il tuo nome" required>
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="la tua email" required>
+
+          <label for="messaggio">Messaggio</label>
+          <textarea id="messaggio" name="messaggio" rows="6" placeholder="Scrivi qui il tuo messaggio" required></textarea>
+
+          <button type="submit">Invia</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© <span id="anno"></span> Nome Cognome. Tutti i diritti riservati.</p>
+    <script>
+      document.getElementById('anno').textContent = new Date().getFullYear();
+    </script>
+  </footer>
+</body>
+</html>

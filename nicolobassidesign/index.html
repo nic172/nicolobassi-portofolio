@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Nicolò Bassi — Portfolio</title>
+  <meta name="description" content="Portfolio di Nome Cognome — sviluppatore / designer / freelancer. Qui trovi chi sono, cosa faccio e come contattarmi.">
+ <link rel="stylesheet" href="style-index.css">
+</head>
+<body>
+  <!-- Header / navigazione -->
+  <header>
+    <nav aria-label="Navigazione principale">
+      <a href="index.html">Home</a> |
+      <a href="progetti.html">Progetti</a> |
+      <a href="contatti.html">Contatti</a>
+    </nav>
+
+    <h1>Nicolò Bassi</h1>
+    <p>Ruolo / Titolo professionale (es. Web Developer, UX Designer, Brand Strategist).</p>
+  </header>
+
+  <section id="chi-sono">
+  <div class="box">
+    <h2>Chi sono</h2>
+    <p>Sono uno sviluppatore web con 6 anni di esperienza...</p>
+  </div>
+</section>
+
+<section id="cosa-faccio">
+  <div class="box">
+    <h2>Cosa faccio</h2>
+    <ul>
+      <li>Progettazione siti web</li>
+      <li>Design di brand e loghi</li>
+      <li>Consulenza UX/UI</li>
+    </ul>
+  </div>
+</section>
+
+
+   
+
+    <!-- Sezione Contatti -->
+    <section id="contatti" aria-labelledby="contatti-title">
+      <h2 id="contatti-title">Contatti</h2>
+      <p>Mail: <a href="mailto:tuoindirizzo@example.com">tuoindirizzo@example.com</a></p>
+      <p>Telefono: +39 333 123 4567</p>
+
+    
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© <span id="anno"></span> Nicolò Bassi. Tutti i diritti riservati.</p>
+
+    <script>
+      // script minimo per aggiornare l'anno corrente (puoi rimuoverlo se non vuoi JS)
+      document.getElementById('anno').textContent = new Date().getFullYear();
+    </script>
+  </footer>
+</body>
+</html>

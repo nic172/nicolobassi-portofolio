@@ -1,0 +1,190 @@
+/* Import Google Font moderno */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Colori principali */
+:root {
+  --bg-color: #000000;       /* Nero */
+  --accent-color: #c8a2c8;   /* Lilla tenue */
+  --text-color: #f5f5f5;     /* Testo chiaro */
+  --muted-color: #bbbbbb;    /* Testo secondario */
+}
+
+/* Corpo pagina */
+body {
+  font-family: 'Poppins', sans-serif; /* Font moderno */
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.6;
+  letter-spacing: 0.5px; /* un po’ di spacing per più eleganza */
+}
+
+
+/* Header */
+header {
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+header h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--accent-color);
+  letter-spacing: 2px;
+}
+
+header p {
+  font-size: 1.2rem;
+  color: var(--muted-color);
+  margin-top: 0.5rem;
+}
+
+/* Navigazione */
+/* Navigazione */
+nav {
+  margin-bottom: 2rem;
+}
+
+nav a {
+  color: var(--text-color);
+  text-decoration: none;
+  margin: 0 1rem;
+  font-weight: 500;
+  display: inline-block;
+  position: relative; /* necessario per pseudo-elemento */
+  transition: color 0.3s ease, transform 0.3s ease;
+  border-right: #ffff;
+  
+}
+
+/* Hover ingrandimento */
+nav a:hover {
+  color: var(--accent-color);
+  transform: scale(1.15);
+}
+
+/* Linea animata sotto il link */
+nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px; /* distanza sotto il testo */
+  width: 0%;
+  height: 2px;
+  background: var(--accent-color);
+  transition: width 0.3s ease;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+
+/* Contenitori a box */
+/* Contenitori generali delle sezioni */
+section {
+  max-width: 1000px;      /* più spazio interno */
+  margin: 6rem auto;      /* più distanza dai bordi superiori/inferiori */
+  padding: 0 2rem;        /* più padding laterale */
+  display: grid;
+  gap: 2.5rem;            /* spazio maggiore tra i box */
+}
+
+/* Box individuali */
+.box {
+  background: #111111;
+  padding: 2.5rem;        /* padding interno più ampio */
+  border-radius: 16px;    /* angoli più arrotondati */
+  margin-bottom: 0;       /* già gestito dalla griglia gap */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: default;
+}
+
+/* Hover sui box: ingrandimento + ombra */
+.box:hover {
+  transform: scale(1.05);
+  box-shadow: 0 16px 30px rgba(200, 162, 200, 0.35); /* ombra più visibile */
+}
+
+/* Titoli dei box */
+.box h2 {
+  color: var(--accent-color);
+  margin-bottom: 1rem;
+  font-size: 2rem;
+}
+
+/* Testi e liste dentro i box */
+.box p, .box li {
+  color: var(--text-color);
+  margin-top: 0.5rem;
+}
+
+/* Lista con pallini lilla */
+ul li {
+  list-style: none;
+  padding-left: 1.2rem;
+  position: relative;
+}
+
+ul li::before {
+  content: "•";
+  color: var(--accent-color);
+  position: absolute;
+  left: 0;
+}
+
+
+
+/* Form contatti */
+form {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+input,
+textarea {
+  padding: 0.8rem;
+  border: 2px solid #222;
+  border-radius: 8px;
+  background: #111;
+  color: var(--text-color);
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+input:focus,
+textarea:focus {
+  border-color: var(--accent-color);
+  outline: none;
+}
+
+button {
+  background: var(--accent-color);
+  color: #000;
+  font-weight: 600;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #e1cce1;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 2rem 1rem;
+  font-size: 0.9rem;
+  color: var(--muted-color);
+  border-top: 1px solid #222;
+}
